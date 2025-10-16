@@ -46,7 +46,7 @@
                         <img src="{{\App\Constants\DirectoryConstant::UPLOAD_FOLDER_LOGO.\App\Helpers\Functions::getSetting()->logo}}"
                              alt="logo">
                     @else
-                        air.concept
+                        Para Decor
                     @endif
                 </a>
             @else
@@ -55,7 +55,7 @@
                         <img src="{{\App\Constants\DirectoryConstant::UPLOAD_FOLDER_LOGO.\App\Helpers\Functions::getSetting()->logo}}"
                              alt="logo">
                     @else
-                        effekt
+                        Para Decor
                     @endif
                 </a>
             @endif
@@ -107,14 +107,12 @@
                 <div class="col sqs-col-12 span-12">
                     <div class="sqs-block html-block sqs-block-html" data-block-type="2"
                          id="block-04f6434df3a15da7abb7">
-                        <div class="sqs-block-content"><p class="text-align-center">&nbsp;Design by <a href="https://themeforest.net/">Themeforest</a></p>
+                        <div class="sqs-block-content"><p class="text-align-center">&nbsp;Copyright © 2025 Para Decor. All Rights Reserved</a></p>
                         </div>
                     </div>
                     <div class="sqs-block socialaccountlinks-v2-block sqs-block-socialaccountlinks-v2"
                          data-block-type="54" id="block-yui_3_17_2_80_1508967373173_6221">
                         <div class="sqs-block-content">
-
-
                             <div class="sqs-svg-icon--outer social-icon-alignment-center social-icons-color-black social-icons-size-small social-icons-style-regular ">
                                 <nav class="sqs-svg-icon--list">
                                     <a href="{{isset(\App\Helpers\Functions::getSetting()->link_website) && \App\Helpers\Functions::getSetting()->link_website ? \App\Helpers\Functions::getSetting()->link_website : '#' }}"
@@ -129,7 +127,7 @@
                                     </a>
                                     <a href="{{isset(\App\Helpers\Functions::getSetting()->link_facebook) && \App\Helpers\Functions::getSetting()->link_facebook ? \App\Helpers\Functions::getSetting()->link_facebook : '#' }}"
                                        target="_blank"
-                                       class="sqs-svg-icon--wrapper facebook" aria-label="EFFEKT">
+                                       class="sqs-svg-icon--wrapper facebook" aria-label="Para">
                                         <div>
                                             <svg class="sqs-svg-icon--social" viewBox="0 0 64 64">
                                                 <use class="sqs-use--icon" xlink:href="#facebook-icon"></use>
@@ -139,7 +137,7 @@
                                     </a>
                                     <a href="{{isset(\App\Helpers\Functions::getSetting()->link_twitter) && \App\Helpers\Functions::getSetting()->link_twitter ? \App\Helpers\Functions::getSetting()->link_twitter : '#' }}"
                                        target="_blank"
-                                       class="sqs-svg-icon--wrapper twitter" aria-label="EFFEKT Architects">
+                                       class="sqs-svg-icon--wrapper twitter" aria-label="Para Architects">
                                         <div>
                                             <svg class="sqs-svg-icon--social" viewBox="0 0 64 64">
                                                 <use class="sqs-use--icon" xlink:href="#twitter-icon"></use>
@@ -149,18 +147,7 @@
                                     </a>
                                     <a href="{{isset(\App\Helpers\Functions::getSetting()->link_instagram) && \App\Helpers\Functions::getSetting()->link_instagram ? \App\Helpers\Functions::getSetting()->link_instagram : '#' }}"
                                        target="_blank"
-                                       class="sqs-svg-icon--wrapper instagram" aria-label="EFFEKT Architects">
-                                        <div>
-                                            <svg class="sqs-svg-icon--social" viewBox="0 0 64 64">
-                                                <use class="sqs-use--icon" xlink:href="#instagram-icon"></use>
-                                                <use class="sqs-use--mask" xlink:href="#instagram-mask"></use>
-                                            </svg>
-                                        </div>
-                                    </a>
-
-                                    <a href="{{isset(\App\Helpers\Functions::getSetting()->link_custom) && \App\Helpers\Functions::getSetting()->link_custom ? \App\Helpers\Functions::getSetting()->link_custom : '#' }}"
-                                       target="_blank"
-                                       class="sqs-svg-icon--wrapper" aria-label="EFFEKT Architects">
+                                       class="sqs-svg-icon--wrapper instagram" aria-label="Para Architects">
                                         <div>
                                             <svg class="sqs-svg-icon--social" viewBox="0 0 64 64">
                                                 <use class="sqs-use--icon" xlink:href="#instagram-icon"></use>

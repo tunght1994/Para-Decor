@@ -11,7 +11,7 @@
                     <a class="navbar-brand" href="/">
                         <img class="brand-logo" alt="stack admin logo"
                              src="/backend/app-assets/images/logo/stack-logo.png">
-                        <h2 class="brand-text">Air.Concept</h2>
+                        <h2 class="brand-text">Para Decor</h2>
                     </a>
                 </li>
                 <li class="nav-item d-md-none">
@@ -121,8 +121,8 @@
                             <span class="user-name">{{user && user.name?user.name:'Admin' }}</span>
                         </a>
                         <div class="dropdown-menu dropdown-menu-right" :class="{show: show_user === true}">
-                            <a class="dropdown-item" @click="editProfile"><i class="ft-user"></i> Edit Profile</a>
-                            <div class="dropdown-divider"></div>
+                            <!-- <a class="dropdown-item" @click="editProfile"><i class="ft-user"></i> Edit Profile</a>
+                            <div class="dropdown-divider"></div> -->
                             <a class="dropdown-item" @click="logout"><i class="ft-power"></i> Logout</a>
                         </div>
                     </li>

@@ -102,15 +102,21 @@ class CategoryNewController extends Controller
      */
     public function destroy($id)
     {
-        $cate = CategoryNew::where('id',$id)->with('products')->first();
-        if(count($cate->products)){
+        $category = \App\CategoryNew::findOrFail($id);
+
+        if ($category->news()->exists()) {
             return response()->json([
                 'success' => false,
-                'message' => 'Tồn tại sản phẩm, không được xóa !'
-            ]);
-        }else {
-            $cate->delete();
+                'message' => 'Tồn tại bài viết, không được xóa!'
+            ], 422); // Mã lỗi 422 Unprocessable Entity
         }
+
+        $category->delete();
+
+        return response()->json([
+            'success' => true,
+            'message' => 'Đã xóa danh mục thành công!'
+        ]);
     }
 
     public function serialize(Request $request)

@@ -71,6 +71,7 @@ main a,td,p{
     pointer-events: none;
     transform: translate(-50%, -50%);
     transition: .1s;
+    display: none;
   }
   
   .cursor2{
@@ -84,6 +85,8 @@ main a,td,p{
     pointer-events: none;
     transform: translate(-50%, -50%);
     transition: .15s;
+    display: none;
+
   }
   
   .content:hover ~ .cursor{

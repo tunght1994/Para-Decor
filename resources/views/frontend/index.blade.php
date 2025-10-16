@@ -3,27 +3,27 @@
 
 @if(App::isLocale('vi'))
 @section('title')
-    <title>air.concept</title>
+    <title>Para Decor</title>
 @endsection
 @section('meta-title')
     <meta property="og:title"
-          content="{{isset(\App\Helpers\Functions::getSetting()->title_vn) && \App\Helpers\Functions::getSetting()->title_vn ? \App\Helpers\Functions::getSetting()->title_vn : 'air.concept' }}">
+          content="{{isset(\App\Helpers\Functions::getSetting()->title_vn) && \App\Helpers\Functions::getSetting()->title_vn ? \App\Helpers\Functions::getSetting()->title_vn : 'Para Decor' }}">
 @endsection
 @section('meta-description')
     <meta name="description"
-          content="{{isset(\App\Helpers\Functions::getSetting()->description_vn) && \App\Helpers\Functions::getSetting()->description_vn ? \App\Helpers\Functions::getSetting()->description_vn : 'air.concept' }}">
+          content="{{isset(\App\Helpers\Functions::getSetting()->description_vn) && \App\Helpers\Functions::getSetting()->description_vn ? \App\Helpers\Functions::getSetting()->description_vn : 'Para Decor' }}">
 @endsection
 @else
 @section('title')
-    <title>air.concept</title>
+    <title>Para Decor</title>
 @endsection
 @section('meta-title')
     <meta property="og:title"
-          content="{{isset(\App\Helpers\Functions::getSetting()->title_en) && \App\Helpers\Functions::getSetting()->title_en ? \App\Helpers\Functions::getSetting()->title_en : 'air.concept' }}">
+          content="{{isset(\App\Helpers\Functions::getSetting()->title_en) && \App\Helpers\Functions::getSetting()->title_en ? \App\Helpers\Functions::getSetting()->title_en : 'Para Decor' }}">
 @endsection
 @section('meta-description')
     <meta name="description"
-          content="{{isset(\App\Helpers\Functions::getSetting()->description_en) && \App\Helpers\Functions::getSetting()->description_en ? \App\Helpers\Functions::getSetting()->description_en : 'air.concept' }}">
+          content="{{isset(\App\Helpers\Functions::getSetting()->description_en) && \App\Helpers\Functions::getSetting()->description_en ? \App\Helpers\Functions::getSetting()->description_en : 'Para Decor' }}">
 @endsection
 @endif
 
@@ -50,8 +50,7 @@
                             <div class="slide swiper-slide">
                                 <a href="{{$item->url}}">
                                     <div class="img-wrap cover">
-                                        <img
-                                            alt="air.concept"
+                                        <img alt="Para Decor"
                                             data-sizes="auto"
                                             data-srcset="{{\App\Constants\DirectoryConstant::UPLOAD_FOLDER_SLIDE.$item->image}}?format=750w 750w,
                                                 {{\App\Constants\DirectoryConstant::UPLOAD_FOLDER_SLIDE.$item->image}}?format=1000w 1000w,
